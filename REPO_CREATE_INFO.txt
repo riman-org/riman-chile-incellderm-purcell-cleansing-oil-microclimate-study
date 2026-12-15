@@ -1,0 +1,6 @@
+Owner: riman-org
+Repository name: riman-chile-incellderm-purcell-cleansing-oil-microclimate-study
+Description (307/350 chars): RIMAN Skincare & INCELLDERM Purcell Cleansing Oil (Chile): Clinical & Microclimate Evaluation of INCELLDERM Purcell Cleansing Oil in the Chilean Market... 6-language paper, n=200 dataset & INCI index: https://www.riman.win/www/en/reports/detail/chile-incellderm-purcell-cleansing-oil-microclimate-study.html
+Website (About URL): https://www.riman.win/www/en/reports/detail/chile-incellderm-purcell-cleansing-oil-microclimate-study.html
+GitHub Repo URL: https://github.com/riman-org/riman-chile-incellderm-purcell-cleansing-oil-microclimate-study
+GitHub Pages URL: https://riman-org.github.io/riman-chile-incellderm-purcell-cleansing-oil-microclimate-study/
