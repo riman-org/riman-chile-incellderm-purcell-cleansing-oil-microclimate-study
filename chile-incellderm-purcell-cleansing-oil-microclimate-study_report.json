@@ -859,5 +859,9 @@
       ],
       "conclusion": "L'Huile Démaquillante INCELLDERM Purcell démontre une texture supérieure après rinçage et une crédibilité de réparation de la barrière sur le marché chilien, en particulier parmi les segments à haut patrimoine net et B2B. Bien que l'adaptation au microclimat soit généralement positive, les défis d'émulsification dans les zones côtières à haute humidité nécessitent des interventions éducatives ciblées. Les principales contraintes de croissance ne sont pas l'efficacité du produit, mais plutôt la disponibilité de la distribution et la sensibilité au prix. La mise en œuvre stratégique de programmes d'essai et l'amélioration de l'accessibilité numérique via les canaux officiels seront essentielles pour convertir les utilisateurs passifs en promoteurs et élargir la part de marché en Amérique latine."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
